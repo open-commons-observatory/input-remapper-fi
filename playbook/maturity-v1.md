@@ -28,7 +28,7 @@ On 3,249 records (13 MB, one file per record): `pz.py status` 1.1 s, `validate` 
 - **Non-Latin and mixed-language trackers**: the first project was Russian and English; keyword rules (symptoms, heuristics) are English-centric and precision on other languages is unknown.
 - **Windows shells and other Python versions**: developed and tested on Linux with a recent Python 3 only.
 - **Keyword heuristics** (`--heuristics zapret`, symptom rules) are project-specific examples with measured precision of about two thirds; they must be rewritten and re-measured for a new project.
-- **No versioning, changelog or licence yet**; the repository is private.
+- **No versioning or changelog yet**; the licence is 0BSD (the root `LICENSE`); the repository is private.
 - **Single-source knowledge in the example dataset**: findings in the first project rest on one maintainer's statements plus code, untested by experiment (see its review).
 
 
